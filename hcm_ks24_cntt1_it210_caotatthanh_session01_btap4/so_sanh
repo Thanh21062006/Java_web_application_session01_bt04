@@ -1,0 +1,7 @@
+Tiêu chí	            Constructor Injection	            Field Injection
+Tính an toàn	        Cao (bắt buộc có dependency)	    Thấp (có thể null)
+Unit test	            Dễ (truyền mock qua constructor)	Khó (phải dùng reflection)
+Immutable (final)	    Có thể dùng final	                Không dùng được
+Rõ ràng dependency	    Rõ (nhìn constructor là biết)	    Ẩn (phải đọc field)
+Linh hoạt runtime	    Kém hơn (fixed)	                    Linh hoạt hơn
+️Dễ gây lỗi runtime	    Thấp	                            Cao
